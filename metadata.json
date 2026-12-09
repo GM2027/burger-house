@@ -1,0 +1,6 @@
+{
+  "name": "BURGER HOUSE",
+  "description": "BURGER HOUSE 프리미엄 햄버거 주문 및 매장 관리 웹 앱 (LocalStorage 기반 정적 웹 앱)",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
